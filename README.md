@@ -65,7 +65,7 @@ Project-Repository/
 | 05 | **AI Face Detection & Recognition** | Computer Vision | Detects and recognizes faces in images | https://github.com/Lohith0204/ai-face-detection-and-recognition | https://ai-face-detection-and-recognition.streamlit.app/ |
 | 06 | **AI Script to Video** | Generative AI | Converts scripts into AI-generated videos | https://github.com/Lohith0204/ai-script-to-video | https://ai-script-to-video-wcmu4cdjfdyj3vjhbze6hv.streamlit.app/ |
 | 07 | **AI Image-Based Eyewear Try-On** | Computer Vision | Virtual eyewear try-on using facial landmarks | https://github.com/Lohith0204/ai-image-based-eyewear-tryon | https://ai-image-based-eyewear-tryon.streamlit.app/ |
-| 08 | **AI Plagiarism Detection** | NLP | Detects content similarity and plagiarism | https://github.com/Lohith0204/ai-plagiarism-detection | — |
+| 08 | **AI Plagiarism Detection** | NLP | Detects content similarity and plagiarism | https://github.com/Lohith0204/ai-plagiarism-detection | https://ai-plagiarism-detection.streamlit.app/ |
 | 09 | **AI Object Detection** | Computer Vision | Identifies and localizes objects in images | https://github.com/Lohith0204/ai-object-detection | — |
 | 10 | **AI Text to Image** | Generative AI | Generates images from natural language prompts | https://github.com/Lohith0204/ai-text-to-image | — |
 | 11 | **AI Reverse Image Search** | Computer Vision | Finds visually similar images from datasets | https://github.com/Lohith0204/ai-reverse-image-search | https://ai-reverse-image-search.streamlit.app/ |
