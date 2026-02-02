@@ -3,7 +3,7 @@
 Welcome to my **Applied AI Project Portfolio**, developed during the **Ensar Solutions Internship Program**.  
 This repository presents **14 production-oriented AI applications**, built with a strong focus on **real-world usability, pretrained model integration, and system-level thinking**.
 
-🎯 **Designed for:** Recruiters, AI Engineers, Hiring Managers, and MS (USA) Admissions Committees.
+🎯 **Designed for:** Recruiters, AI Engineers, Data Scientists, Hiring Managers, and MS (USA) Admissions Committees.
 
 ---
 
